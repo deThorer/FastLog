@@ -168,7 +168,7 @@ cd FastLog
 mkdir build  
 cd build  
 cmake ..  
-mingw32-make
+mingw32-make  
 Run: fastlog.exe <logfile>
 
 # Project Structure

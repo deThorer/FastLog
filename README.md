@@ -164,21 +164,12 @@ Throughput: ~2.6 million lines/sec
 ### Build Instructions
 
 git clone https://github.com/deThorer/FastLog.git  
-
 cd FastLog  
-
 mkdir build  
-
 cd build  
-
 cmake ..  
-
 mingw32-make
-
-
-Run:
-
-fastlog.exe <logfile>
+Run: fastlog.exe <logfile>
 
 # Project Structure
 

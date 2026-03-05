@@ -163,35 +163,35 @@ Throughput: ~2.6 million lines/sec
 
 ### Build Instructions
 
-git clone https://github.com/deThorer/FastLog.git  
-cd FastLog  
-mkdir build  
-cd build  
-cmake ..  
-mingw32-make  
-Run: fastlog.exe <logfile>
+- git clone https://github.com/deThorer/FastLog.git  
+- cd FastLog  
+- mkdir build  
+- cd build  
+- cmake ..  
+- mingw32-make  
+- Run: fastlog.exe <logfile>
 
 # Project Structure
 
 FastLog
-│
-├── README.md
-├── CMakeLists.txt
-├── include/
-│   ├── LogEntry.hpp
-│   ├── LogParser.hpp
-│   └── LogAnalyzer.hpp
-│
-├── src/
-│   ├── main.cpp
-│   ├── LogParser.cpp
-│   └── LogAnalyzer.cpp
-│
-├── tests/
-│   └── sample.log
-│
-└── scripts/
-    └── generate_logs.py
+│  
+├── README.md  
+├── CMakeLists.txt  
+├── include/  
+│   ├── LogEntry.hpp  
+│   ├── LogParser.hpp  
+│   └── LogAnalyzer.hpp  
+│  
+├── src/  
+│   ├── main.cpp  
+│   ├── LogParser.cpp  
+│   └── LogAnalyzer.cpp  
+│  
+├── tests/  
+│   └── sample.log  
+│  
+└── scripts/  
+    └── generate_logs.py  
 
 # Future Improvements
 

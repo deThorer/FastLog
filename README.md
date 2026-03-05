@@ -23,55 +23,55 @@ FastLog can be used to quickly inspect server logs, identify common failures, an
 
 FastLog expects logs in the following format:
 
-'YYYY-MM-DD HH:MM:SS [LEVEL] Message'
+`YYYY-MM-DD HH:MM:SS [LEVEL] Message`
 
 Example:
 
-2026-03-04 14:22:31 [ERROR] Database connection failed  
-2026-03-04 14:23:01 [INFO] User login success  
-2026-03-04 15:02:12 [WARNING] High memory usage  
+`2026-03-04 14:22:31 [ERROR] Database connection failed`  
+`2026-03-04 14:23:01 [INFO] User login success`  
+`2026-03-04 15:02:12 [WARNING] High memory usage`  
 
 # Example Usage
 
 ### Analyze a log file
 
-fastlog server.log
+`fastlog server.log`
 
 ### Show top N error messages
 
-fastlog server.log --top 5
+`fastlog server.log --top 5`
 
 ### JSON Output Mode
 
-fastlog server.log --json
+`fastlog server.log --json`
 
 Example JSON output:
 
-{
-  "total_lines": 1000000,
-  "levels": {
-    "INFO": 250000,
-    "WARNING": 250000,
-    "ERROR": 250000,
-    "DEBUG": 250000
-  }
+{  
+  "total_lines": 1000000,  
+  "levels": {  
+    "INFO": 250000,  
+    "WARNING": 250000,  
+    "ERROR": 250000,  
+    "DEBUG": 250000  
+  }  
 }
 
 ### CLI Help
 
-fastlog --help
+`fastlog --help`
 
 Output:
 
 FastLog - High Performance Log Analyzer
 
-Usage:
+Usage:  
   fastlog <logfile> [options]
 
-Options:
-  --top N      Show top N error messages (default: 5)
-  --json       Output results in JSON format
-  --help       Show help message
+Options:  
+  --top N      Show top N error messages (default: 5)  
+  --json       Output results in JSON format  
+  --help       Show help message  
 
 
 # Example Output
@@ -80,20 +80,20 @@ FastLog Analysis
 
 Total lines processed: 1000000
 
-Log Levels
-INFO : 250000
-WARNING : 250000
-ERROR : 250000
+Log Levels  
+INFO : 250000  
+WARNING : 250000  
+ERROR : 250000  
 DEBUG : 250000
 
-Top Error Messages
-Disk full : 62345
-Timeout error : 62123
+Top Error Messages  
+Disk full : 62345  
+Timeout error : 62123  
 Database connection failed : 61890
 
-Errors by Hour
-00 : 41666
-01 : 41667
+Errors by Hour  
+00 : 41666  
+01 : 41667  
 02 : 41666
 
 Processing time: 0.38 seconds  
@@ -115,15 +115,15 @@ Statistics / JSON Output
 
 Core components:
 
-include/
-  LogEntry.hpp
-  LogParser.hpp
-  LogAnalyzer.hpp
+include/  
+  LogEntry.hpp  
+  LogParser.hpp  
+  LogAnalyzer.hpp  
 
-src/
-  main.cpp
-  LogParser.cpp
-  LogAnalyzer.cpp
+src/  
+  main.cpp  
+  LogParser.cpp  
+  LogAnalyzer.cpp  
 
 # Multi-Threaded Processing
 

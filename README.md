@@ -23,7 +23,7 @@ FastLog can be used to quickly inspect server logs, identify common failures, an
 
 FastLog expects logs in the following format:
 
-YYYY-MM-DD HH:MM:SS [LEVEL] Message
+'YYYY-MM-DD HH:MM:SS [LEVEL] Message'
 
 Example:
 
@@ -173,7 +173,7 @@ Throughput: ~2.6 million lines/sec
 
 # Project Structure
 
-FastLog
+FastLog  
 │  
 ├── README.md  
 ├── CMakeLists.txt  

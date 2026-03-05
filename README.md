@@ -1,4 +1,4 @@
-# FastLog 🚀
+# FastLog
 ### High-Performance Multi-Threaded Log Analyzer (C++)
 
 FastLog is a high-performance command-line log analyzer written in modern C++ (C++17).  
